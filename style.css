@@ -1176,3 +1176,22 @@ h3 {
   height: auto;
   margin: 3%;
 }
+
+
+/* NECKLACE */
+
+.necklace_img_pair {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.necklace_img_pair img {
+  height: 50vw;
+  width: auto;
+  object-fit: contain;
+}
