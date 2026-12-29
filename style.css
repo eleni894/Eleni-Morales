@@ -1195,3 +1195,56 @@ h3 {
   width: auto;
   object-fit: contain;
 }
+
+
+/* GALA DRESS */
+
+.gala_sketch_img_pair {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.gala_sketch_img_pair img {
+  height: 30vw;
+  width: auto;
+  object-fit: contain;
+}
+
+.gala_prototype_img_pair {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.gala_prototype_img_pair img {
+  height: 25vw;
+  width: auto;
+  object-fit: contain;
+}
+
+.gala_video_pair {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.gala_video_pair iframe {
+  height: 25vw;
+  width: auto;
+  object-fit: contain;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}

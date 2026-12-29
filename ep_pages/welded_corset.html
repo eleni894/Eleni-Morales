@@ -69,12 +69,23 @@
             I decided to weld and forge a corset to look like an upside down flower and learn how to sew a voluminous tulle skirt to continue the flower mirage on the bottom half.
         </p>
 
+        <div class="gala_sketch_img_pair">
+            <img src="../assets/gala_sketch1.jpg" alt="Front View of Dress">
+            <img src="../assets/gala_sketch2.jpg" alt="Back View of Dress">
+        </div>
+
         <h3>
             Design
         </h3>
         <p class="ep_p">
             I created the pattern for the corset by cutting out panels from similar stiff material. I used cardboard and thick plastic to create three versions before settling on a design and converting that into a .dxf file for manufacturing.
         </p>
+
+        <div class="gala_prototype_img_pair">
+            <img src="../assets/gala_prototype1.jpg" alt="Prototype Corset">
+            <img src="../assets/gala_prototype2.jpg" alt="Prototype Corset">
+            <img src="../assets/gala_prototype3.jpg" alt="CAD of Corset">
+        </div>
 
         <h3>
             Manufacturing
@@ -86,6 +97,24 @@
         <p class="ep_p">
             On the sewing side of things, I created a skirt pattern and sewed layer by layer starting from the base up. I finished with 18 total layers to achieve the volume I envisioned. I am extremely happy with the construction and final result, given this was my first sewing project.
         </p>
+
+        <div class="gala_video_pair">
+            <iframe id="gala_video1" title="Gala video 1" allow="autoplay; encrypted-media" allowfullscreen
+                src="https://www.youtube.com/embed/rNlr-I4FH8A?autoplay=1&mute=1&loop=1&playlist=rNlr-I4FH8A&playsinline=1&enablejsapi=1"></iframe>
+            <iframe id="gala_video2" title="Gala video 2" allow="autoplay; encrypted-media" allowfullscreen
+                src="https://www.youtube.com/embed/ruVZevC1OEg?autoplay=1&mute=1&loop=1&playlist=ruVZevC1OEg&playsinline=1&enablejsapi=1"></iframe>
+        </div>
+
+        <script>
+            function onYouTubeIframeAPIReady() {
+                [['gala_video1', 2], ['gala_video2', 1.25]].forEach(([id, speed]) => {
+                    new YT.Player(id, {
+                        events: { onReady: e => e.target.setPlaybackRate(speed) }
+                    });
+                });
+            }
+        </script>
+        <script src="https://www.youtube.com/iframe_api"></script>
 
         
         <h3>
@@ -109,7 +138,7 @@
             </div>
         </div> -->
 
-        <div style="float: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1vw; width: 100%; max-width: 60vw; margin: 0 auto; box-sizing: border-box; padding: 1%;">
+        <div style="float: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1vw; width: 100%; max-width: 70vw; margin: 0 auto; box-sizing: border-box; padding: 1%;">
             <img src="../assets/gala_landscape.jpg" alt="Wide photo"
                 style="grid-column: 1 / -1; width: 100%; height: auto; display: block;">
 
