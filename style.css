@@ -1257,3 +1257,46 @@ h3 {
   aspect-ratio: 16 / 9;
   margin: 2%;
 }
+
+/* UROP */
+
+.hydroformed_shapes1 {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.hydroformed_shapes1 img {
+  height: 22vw;
+  width: auto;
+  object-fit: contain;
+  /* justify-content: off; */
+}
+
+.hydroformed_pcb {
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 1%;
+  padding-top: 1%;
+}
+
+.hydroformed_pcb img {
+  height: 30vw;
+  width: auto;
+  object-fit: contain;
+  /* justify-content: off; */
+}
+
+.hydroformed_pcb video {
+  height: 30vw;
+  width: auto;
+  object-fit: contain;
+  /* justify-content: off; */
+}
