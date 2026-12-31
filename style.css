@@ -1248,3 +1248,12 @@ h3 {
   aspect-ratio: 16 / 9;
   border: 0;
 }
+
+/* 2.007 */
+
+#live_2007 {
+  width: 60vw;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 2%;
+}
